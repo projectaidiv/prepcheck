@@ -268,7 +268,8 @@ def render_result(res, meta):
     if not crit and ev["grade"] != top:
         notes += f'<div class="note">{escape(t["rules_diff"].format(g=t["grade_" + ev["grade"]]))}</div>'
     if consistency_issues(case):
-        notes += f'<div class="note warn">{escape(t["consistency_warn"].format(v=f"{case['margin_width']:.1f}"))}</div>'
+                mw_txt = format(case["margin_width"], ".1f")
+        notes += f'<div class="note warn">{escape(t["consistency_warn"].format(v=mw_txt))}</div>'
     outside = [p for p in NUMERIC if not (meta["ranges"][p][0] <= case[p] <= meta["ranges"][p][1])]
     if outside:
         notes += f'<div class="note warn">{escape(t["range_warn"].format(names=", ".join(outside)))}</div>'
