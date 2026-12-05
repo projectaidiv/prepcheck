@@ -1,0 +1,108 @@
+{
+  "features": [
+    "occlusal",
+    "axial",
+    "toc",
+    "height",
+    "margin_width",
+    "smoothness",
+    "tooth",
+    "material",
+    "finish_line",
+    "margin_pos",
+    "undercut"
+  ],
+  "numeric": [
+    "occlusal",
+    "axial",
+    "toc",
+    "height",
+    "margin_width",
+    "smoothness"
+  ],
+  "categorical": [
+    "tooth",
+    "material",
+    "finish_line",
+    "margin_pos",
+    "undercut"
+  ],
+  "classes": [
+    "acceptable",
+    "needs_correction",
+    "reject"
+  ],
+  "ranges": {
+    "occlusal": [
+      0.0,
+      4.0
+    ],
+    "axial": [
+      0.0,
+      3.0
+    ],
+    "toc": [
+      0.0,
+      35.0
+    ],
+    "height": [
+      1.0,
+      7.0
+    ],
+    "margin_width": [
+      0.1,
+      2.2
+    ],
+    "smoothness": [
+      1.0,
+      5.0
+    ]
+  },
+  "examples": {
+    "acceptable": {
+      "occlusal": 1.8,
+      "axial": 1.3,
+      "toc": 9,
+      "height": 4.8,
+      "margin_width": 1.3,
+      "smoothness": 5,
+      "tooth": "molar",
+      "material": "emax",
+      "finish_line": "rounded_shoulder",
+      "margin_pos": "equigingival",
+      "undercut": "no"
+    },
+    "needs_correction": {
+      "occlusal": 1.9,
+      "axial": 1.3,
+      "toc": 14,
+      "height": 5.6,
+      "margin_width": 0.9,
+      "smoothness": 4,
+      "tooth": "molar",
+      "material": "emax",
+      "finish_line": "chamfer",
+      "margin_pos": "supragingival",
+      "undercut": "no"
+    },
+    "reject": {
+      "occlusal": 3.3,
+      "axial": 2.6,
+      "toc": 17,
+      "height": 1.2,
+      "margin_width": 1.1,
+      "smoothness": 1,
+      "tooth": "molar",
+      "material": "emax",
+      "finish_line": "shoulder",
+      "margin_pos": "subgingival",
+      "undercut": "no"
+    }
+  },
+  "sklearn_version": "1.6.1",
+  "test_accuracy": 0.8683333333333333,
+  "cv_mean": 0.8672916666666668,
+  "cv_std": 0.0156679963974693,
+  "n_samples": 6000,
+  "data_source": "simulated"
+}
